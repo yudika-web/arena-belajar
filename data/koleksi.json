@@ -1,5 +1,19 @@
 [
   {
+    "title": "Jelajah Sains",
+    "category": "Game",
+    "description": "Menjelajahi dunia terbuka dan melakukan berbagai eksperimen",
+    "image": "./assets/images/1796509581343-jelajah-sains.png",
+    "url": "https://yudika-web.github.io/game-jelajah-sains/",
+    "level": "SMP",
+    "duration": "Belajar mandiri",
+    "tags": [],
+    "date": "2026-12-05",
+    "cta": "Mulai belajar",
+    "newTab": true,
+    "id": "88577b95-f4df-4ab9-a788-49a95847ae43"
+  },
+  {
     "title": "Tenses Town",
     "category": "MPI",
     "description": "Ayo belajar tenses",
