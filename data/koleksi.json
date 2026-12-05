@@ -1,5 +1,19 @@
 [
   {
+    "title": "Tenses Town",
+    "category": "MPI",
+    "description": "Ayo belajar tenses",
+    "image": "./assets/images/1796453914977-tenses-town.png",
+    "url": "https://yudika-web.github.io/tenses-town/",
+    "level": "SD",
+    "duration": "Belajar mandiri",
+    "tags": [],
+    "date": "2026-12-05",
+    "cta": "Mulai belajar",
+    "newTab": true,
+    "id": "5dc55ed8-9bf7-44f6-bac9-82a80addd906"
+  },
+  {
     "title": "Gala Quiz",
     "category": "Aplikasi",
     "description": "Kuis dan CBT Offline buat sekolah yang bermasalah di koneksi Internet",
