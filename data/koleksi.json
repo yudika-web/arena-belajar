@@ -1,5 +1,19 @@
 [
   {
+    "title": "Mathoria",
+    "category": "MPI",
+    "description": "Belajar matematika dasar seru",
+    "image": "./assets/images/1797857256297-mathoria.png",
+    "url": "https://yudika-web.github.io/mathoria/?v=620",
+    "level": "SD",
+    "duration": "Belajar mandiri",
+    "tags": [],
+    "date": "2026-12-21",
+    "cta": "Mulai belajar",
+    "newTab": true,
+    "id": "676e525e-8950-400a-8bdf-99f1fbe4fbdc"
+  },
+  {
     "title": "Jelajah Sains",
     "category": "Game",
     "description": "Menjelajahi dunia terbuka dan melakukan berbagai eksperimen",
